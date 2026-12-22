@@ -1,0 +1,18 @@
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);transition:.4s}
+body[data-theme=ocean]{--bg:#eaf6fb;--p:#0b6e99;--s:#0a2f44;--card:#fff;--tx:#12303f}
+body[data-theme=sunset]{--bg:#fff3e8;--p:#e4572e;--s:#5a1e0b;--card:#fff;--tx:#3a1c10}
+body[data-theme=forest]{--bg:#eef7ea;--p:#2e7d32;--s:#12361a;--card:#fff;--tx:#14301a}
+header{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;text-align:center;padding:30px 12px;animation:drop .8s}
+h1{margin:0;font-size:2.2rem}.themes button{margin:8px 4px;padding:8px 16px;border:2px solid #fff;background:transparent;color:#fff;border-radius:20px;cursor:pointer;transition:.3s}
+.themes button:hover{background:#fff;color:var(--p);transform:scale(1.08)}
+#q{display:block;margin:10px auto;padding:10px 16px;width:min(420px,85%);border-radius:20px;border:none;font-size:1rem}
+nav a{color:#fff;margin:0 10px;font-weight:600;text-decoration:none;border-bottom:2px solid transparent}nav a:hover{border-color:#fff}
+main{max-width:900px;margin:auto;padding:16px}h2{color:var(--p);border-left:8px solid var(--p);padding-left:10px;margin-top:40px}
+.imgs{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.imgs img{max-width:100%;width:420px;border-radius:12px;box-shadow:0 4px 14px #0003;background:#fff;transition:.3s}.imgs img:hover{transform:scale(1.04)}
+.card{background:var(--card);border-radius:12px;margin:10px 0;box-shadow:0 2px 8px #0002;border-left:6px solid var(--p);overflow:hidden;transition:.3s}
+.card:hover{transform:translateX(5px)}summary{cursor:pointer;padding:14px;font-weight:600;list-style:none}
+.num{display:inline-block;background:var(--p);color:#fff;border-radius:50%;width:30px;height:30px;line-height:30px;text-align:center;margin-right:10px}
+.ans{padding:0 18px 12px;animation:open .4s}.ans p{margin:8px 0;line-height:1.5}pre{background:var(--s);color:#fff;padding:10px;border-radius:8px;white-space:pre-wrap;font-family:Consolas,monospace}
+.reveal{opacity:0;transform:translateY(25px);transition:.6s}.reveal.show{opacity:1;transform:none}
+#bar{position:fixed;top:0;left:0;height:5px;background:var(--p);width:0;z-index:9}
+@keyframes drop{from{opacity:0;transform:translateY(-30px)}}@keyframes open{from{opacity:0;transform:scaleY(.8)}}
